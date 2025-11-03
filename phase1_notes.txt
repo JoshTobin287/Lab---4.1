@@ -1,0 +1,10 @@
+1.What status line did you get and what does it mean?
+The status line i got is HTTP/1.1 200 OK. This means that it tells you whether the  request succeded or was redirected
+
+2.What is the Server header value? Is it specific (nginx/1.22) or generic?
+The server head value is Apache/2.4.7  (Ubuntu) is generic
+
+3.What is the <title> of the page (if present)?
+Go ahead and ScanMe!
+
+4.Do you see any <form> elements? What are their action attributes (copy them)?
