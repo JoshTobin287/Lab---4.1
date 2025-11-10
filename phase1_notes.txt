@@ -8,3 +8,22 @@ The server head value is Apache/2.4.7  (Ubuntu) is generic
 Go ahead and ScanMe!
 
 4.Do you see any <form> elements? What are their action attributes (copy them)?
+no
+
+5.Did requests and curl report the same status and server header?
+Yes they both had the same status and sercer header 
+
+6.Did the response change (status, server header, content-length) when the User-Agent was MyTestAgent/1.0?
+No it did not but some similar such as status
+
+7.If it had changed, what could that mean about the server’s defenses?
+the server might detect unusual activty or known scanning agents
+
+8.What three pieces of information from the steps above would be most useful in a reconnaissance report, and why?
+Server header, status code and page title 
+
+9.One quick defensive suggestion an admin could use to reduce information leakage from headers.
+hide or modify headers 
+
+lab4-1_collect_headers.py notes: 
+The variations are: server,conten type and content_length

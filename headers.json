@@ -1,0 +1,18 @@
+[
+  {
+    "url": "http://example.com",
+    "status": 200,
+    "final_url": "http://example.com/",
+    "server": null,
+    "content_type": "text/html",
+    "content_length": "363"
+  },
+  {
+    "url": "https://google.com",
+    "status": 200,
+    "final_url": "https://www.google.com/",
+    "server": "gws",
+    "content_type": "text/html; charset=ISO-8859-1",
+    "content_length": null
+  }
+]

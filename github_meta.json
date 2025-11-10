@@ -1,0 +1,97 @@
+{
+  "url": "https://github.com",
+  "title": "GitHub \u00b7 Change is constant. GitHub keeps you ahead. \u00b7 GitHub",
+  "meta_description": "Join the world's most widely adopted, AI-powered developer platform where millions of developers, businesses, and the largest open source community build software that advances humanity.",
+  "forms": [
+    {
+      "method": "GET",
+      "action": "https://github.com",
+      "inputs": [
+        {
+          "name": "query-builder-test",
+          "type": "text",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "action": "https://github.com/search/feedback",
+      "inputs": [
+        {
+          "name": "authenticity_token",
+          "type": "hidden",
+          "value": "IhpgNtam4rzN4tK26PJS1Y+4vv37P8FZ6pK6HDL2/mBln6OKtcWSYVJO5iLLwd9fzFcNTk40MMrFBQejAk6TIA=="
+        },
+        {
+          "name": "include_email",
+          "type": "checkbox",
+          "value": null
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "action": "https://github.com/search/custom_scopes",
+      "inputs": [
+        {
+          "name": "authenticity_token",
+          "type": "hidden",
+          "value": "SpouF0/896pEYibyvUCCAHGAg+wCb5Zk6QYprZ157dl0pxvDdIh6mwigoIjaONt/C0fRGCIuNTISzXEah3Jy2w=="
+        },
+        {
+          "name": "custom_scope_id",
+          "type": "hidden",
+          "value": null
+        },
+        {
+          "name": "custom_scope_name",
+          "type": "text",
+          "value": null
+        },
+        {
+          "name": null,
+          "type": "hidden",
+          "value": "Py4wFfB14xc3Dd5Ep/19+87DS267S4r+M5ZC+JVvKWkrOxEo/43ma12ERcax1S8UsE7ESqUyZU/2O/YQzDP8YA=="
+        },
+        {
+          "name": "custom_scope_query",
+          "type": "text",
+          "value": null
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "action": "https://github.com/signup",
+      "inputs": [
+        {
+          "name": "source",
+          "type": "hidden",
+          "value": "form-home-signup"
+        },
+        {
+          "name": "user_email",
+          "type": "email",
+          "value": null
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "action": "https://github.com/signup",
+      "inputs": [
+        {
+          "name": "source",
+          "type": "hidden",
+          "value": "form-home-signup"
+        },
+        {
+          "name": "user_email",
+          "type": "email",
+          "value": null
+        }
+      ]
+    }
+  ]
+}
